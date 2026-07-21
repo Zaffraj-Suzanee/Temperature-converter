@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: tempconver
+  data:
+      mongodb:
+      host: localhost
+      port: 27017
+      database: tempconv
+      
+server:
+  port: 8080
